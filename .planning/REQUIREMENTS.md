@@ -91,20 +91,44 @@
 
 ## Traceability
 
-| REQ-ID | Roadmap Phase |
-|--------|---------------|
-| FOUND-01 to FOUND-04 | Phase 1 |
-| CMS-01 to CMS-04 | Phase 2 |
-| ANIM-01 to ANIM-05 | Phase 3 |
-| BRAND-01 | Phase 1 (brand) |
-| PAGE-01, HERO-01 to HERO-04 | Phase 4–5 |
-| BRAND-02, BRAND-03, BRAND-04 | Phase 4–5 |
-| PAGE-02 to PAGE-04 | Phase 5–6 |
-| PAGE-05, CONT-01 to CONT-03 | Phase 6 |
-| PAGE-03 (case study content) | Phase 7 |
-| HERO-01 (WebGL hero) | Phase 8 |
-| SEO-01 to SEO-04 | Phase 9–10 |
+| REQ-ID | Roadmap Phase | Status |
+|--------|---------------|--------|
+| FOUND-01 | Phase 1 | Pending |
+| FOUND-02 | Phase 1 | Pending |
+| FOUND-03 | Phase 1 | Pending |
+| FOUND-04 | Phase 1 | Pending |
+| BRAND-01 | Phase 1 | Pending |
+| CMS-01 | Phase 2 | Pending |
+| CMS-02 | Phase 2 | Pending |
+| CMS-03 | Phase 2 | Pending |
+| CMS-04 | Phase 2 | Pending |
+| ANIM-01 | Phase 3 | Pending |
+| ANIM-02 | Phase 3 | Pending |
+| HERO-04 | Phase 3 | Pending |
+| ANIM-03 | Phase 4 | Pending |
+| ANIM-04 | Phase 4 | Pending |
+| PAGE-01 | Phase 5 | Pending |
+| HERO-02 | Phase 5 | Pending |
+| HERO-03 | Phase 5 | Pending |
+| ANIM-05 | Phase 5 | Pending |
+| BRAND-02 | Phase 5 | Pending |
+| BRAND-03 | Phase 5 | Pending |
+| BRAND-04 | Phase 5 | Pending |
+| PAGE-02 | Phase 6 | Pending |
+| PAGE-04 | Phase 6 | Pending |
+| PAGE-05 | Phase 7 | Pending |
+| CONT-01 | Phase 7 | Pending |
+| CONT-02 | Phase 7 | Pending |
+| CONT-03 | Phase 7 | Pending |
+| PAGE-03 | Phase 8 | Pending |
+| HERO-01 | Phase 9 | Pending |
+| SEO-01 | Phase 10 | Pending |
+| SEO-02 | Phase 10 | Pending |
+| SEO-03 | Phase 10 | Pending |
+| SEO-04 | Phase 10 | Pending |
+
+**Coverage:** 33/33 v1 requirements mapped to exactly one phase. No orphans, no duplicates.
 
 ---
 
-*Last updated: 2026-05-16 after initial requirements definition*
+*Last updated: 2026-05-16 after roadmap creation (10 phases, full coverage)*
