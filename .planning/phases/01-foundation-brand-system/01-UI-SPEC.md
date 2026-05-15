@@ -627,6 +627,7 @@ The Phase 1 plan must ship this as the literal contents of `src/app/globals.css`
   --shadow-glass: 0 1px 0 0 rgba(255, 255, 255, 0.06) inset, 0 8px 24px -4px rgba(0, 0, 0, 0.5);
   --shadow-glass-lg: 0 1px 0 0 rgba(255, 255, 255, 0.08) inset, 0 20px 48px -8px rgba(0, 0, 0, 0.6);
   --shadow-glow-primary: 0 0 0 1px rgba(34, 211, 238, 0.4), 0 0 24px -4px rgba(34, 211, 238, 0.45);
+  --shadow-focus-ring: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-primary);
 
   /* Durations */
   --duration-fast: 150ms;

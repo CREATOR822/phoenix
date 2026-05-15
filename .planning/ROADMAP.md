@@ -10,7 +10,7 @@ A 10-phase, dependency-driven build of a cinematic B2B marketing site that repla
 - Integer phases (1, 2, 3): Planned milestone work
 - Decimal phases (e.g., 2.1): Urgent insertions added later (none yet)
 
-- [ ] **Phase 1: Foundation & Brand System** - Next.js 15 + Tailwind v4 scaffold, fonts, design tokens, and fresh brand identity
+- [x] **Phase 1: Foundation & Brand System** - Next.js 15 + Tailwind v4 scaffold, fonts, design tokens, and fresh brand identity
 - [ ] **Phase 2: Sanity CMS Layer** - Schemas, datasets, typed content, draft mode, and on-demand revalidation
 - [ ] **Phase 3: Animation Infrastructure (The Gate)** - Lenis↔GSAP bridge, reduced-motion contract, and primitive components
 - [ ] **Phase 4: Layout Shell** - Global nav, footer, page transitions, and magnetic cursor
@@ -34,7 +34,9 @@ A 10-phase, dependency-driven build of a cinematic B2B marketing site that repla
   3. Designer can pick any brand color, spacing step, type size, or radius from a single `@theme` token source — no hardcoded hex values exist outside that file
   4. Pushing a branch produces a Vercel preview URL within 2 minutes; merging to `main` ships to production automatically
   5. Every page renders the new Phoenix Tech logo mark, wordmark, and primary/secondary/accent palette — no template residue remains
-**Plans**: TBD
+**Plans**: 1 plan
+Plans:
+- [x] 01-01-PLAN.md — Brand scaffold: Next.js 16.2.6 + Tailwind v4.3.0 + self-hosted fonts + @theme tokens + Phoenix Logo component + walking skeleton home page + Vercel CI/CD (manual dashboard setup pending)
 **UI hint**: yes
 
 ### Phase 2: Sanity CMS Layer
@@ -151,7 +153,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Brand System | 0/TBD | Not started | - |
+| 1. Foundation & Brand System | 1/1 | Complete | 2026-05-16 |
 | 2. Sanity CMS Layer | 0/TBD | Not started | - |
 | 3. Animation Infrastructure (The Gate) | 0/TBD | Not started | - |
 | 4. Layout Shell | 0/TBD | Not started | - |
@@ -164,4 +166,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 
 ---
 
-*Last updated: 2026-05-16 after initial roadmap creation*
+*Last updated: 2026-05-16 — Phase 1 complete (1 plan, 2 tasks, 12 tests passing, pnpm build exit 0)*

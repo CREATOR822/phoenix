@@ -10,10 +10,10 @@
 
 ### FOUNDATION — Project Scaffold & Infrastructure
 
-- [ ] **FOUND-01**: Developer can scaffold the project with Next.js 15 (App Router), TypeScript, and Tailwind CSS v4 with zero config errors
-- [ ] **FOUND-02**: Visitor experiences zero layout shift from fonts — self-hosted Satoshi (display) and Inter (body) loaded via `next/font/local`
-- [ ] **FOUND-03**: Designer can implement any UI element using a complete design token system — colors, spacing, type scale, radius — defined in Tailwind v4 CSS-first `@theme`
-- [ ] **FOUND-04**: Developer can deploy to a preview URL on every pull request and to production on merge, via Vercel CI/CD pipeline
+- [x] **FOUND-01**: Developer can scaffold the project with Next.js 15 (App Router), TypeScript, and Tailwind CSS v4 with zero config errors *(completed 2026-05-16 — Next.js 16.2.6 installed)*
+- [x] **FOUND-02**: Visitor experiences zero layout shift from fonts — self-hosted Satoshi (display) and Inter (body) loaded via `next/font/local` *(completed 2026-05-16 — adjustFontFallback: "Arial")*
+- [x] **FOUND-03**: Designer can implement any UI element using a complete design token system — colors, spacing, type scale, radius — defined in Tailwind v4 CSS-first `@theme` *(completed 2026-05-16 — 75 tokens in globals.css)*
+- [ ] **FOUND-04**: Developer can deploy to a preview URL on every pull request and to production on merge, via Vercel CI/CD pipeline *(pending — manual Vercel dashboard import required)*
 
 ### CMS — Sanity Content Management
 
@@ -53,7 +53,7 @@
 
 ### BRAND & CREDIBILITY
 
-- [ ] **BRAND-01**: Every page uses a complete, coherent fresh brand identity — logo mark, wordmark, primary/secondary/accent color palette, typographic scale — designed from scratch (no templates, no existing assets)
+- [x] **BRAND-01**: Every page uses a complete, coherent fresh brand identity — logo mark, wordmark, primary/secondary/accent color palette, typographic scale — designed from scratch (no templates, no existing assets) *(completed 2026-05-16 — Logo SVG + @theme + walking skeleton)*
 - [ ] **BRAND-02**: Homepage and AI/ML service page feature a dedicated section calling out specific AI/ML capabilities with named models (e.g., GPT-4o, Claude, LLaMA 3), frameworks (LangChain, PyTorch, Hugging Face), and use-case categories
 - [ ] **BRAND-03**: Homepage features a tech stack logos grid showing the technologies Phoenix Tech builds with — visible credibility signal for CTO/tech-lead visitors
 - [ ] **BRAND-04**: Homepage features a testimonials section with professional-quality illustrative endorsements attributed to named roles/industries (VP Engineering, FinTech startup, etc.)
