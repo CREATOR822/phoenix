@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color — canvas */
+  --color-bg: #0A0A0F;
+  --color-bg-elevated: #101018;
+  --color-surface: #13131C;
+  --color-surface-glass: rgba(255, 255, 255, 0.04);
+  --color-surface-glass-strong: rgba(255, 255, 255, 0.06);
+
+  /* Color — text */
+  --color-fg: #F5F5F7;
+  --color-fg-muted: #A1A1AA;
+  --color-fg-subtle: #71717A;
+  --color-fg-inverse: #0A0A0F;
+
+  /* Color — borders */
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.14);
+  --color-border-accent: #22D3EE;
+
+  /* Color — accent */
+  --color-primary: #22D3EE;
+  --color-primary-hover: #67E8F9;
+  --color-primary-press: #06B6D4;
+  --color-primary-soft: rgba(34, 211, 238, 0.12);
+  --color-secondary: #A78BFA;
+  --color-secondary-soft: rgba(167, 139, 250, 0.10);
+
+  /* Color — semantic */
+  --color-success: #34D399;
+  --color-warning: #FBBF24;
+  --color-danger: #F87171;
+  --color-danger-soft: rgba(248, 113, 113, 0.10);
+
+  /* Color — utility */
+  --color-focus-ring: #22D3EE;
+  --color-scrim: rgba(10, 10, 15, 0.72);
+
+  /* Spacing */
+  --spacing: 4px;
+
+  /* Radius */
+  --radius-none: 0;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+
+  /* Type sizes */
+  --text-display: 4.75rem;
+  --text-h1: 3.0625rem;
+  --text-h2: 2.4375rem;
+  --text-h3: 1.5625rem;
+  --text-h4: 1.25rem;
+  --text-body-lg: 1.25rem;
+  --text-body: 1rem;
+  --text-body-sm: 0.875rem;
+  --text-label: 0.875rem;
+  --text-caption: 0.75rem;
+  --text-eyebrow: 0.75rem;
+  --text-button: 0.875rem;
+  --text-mono: 0.875rem;
+
+  /* Tracking */
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.05em;
+  --tracking-brand: 0.15em;
+  --tracking-button: 0.1em;
+
+  /* Shadows */
+  --shadow-glass-sm: 0 1px 0 0 rgba(255, 255, 255, 0.04) inset, 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --shadow-glass: 0 1px 0 0 rgba(255, 255, 255, 0.06) inset, 0 8px 24px -4px rgba(0, 0, 0, 0.5);
+  --shadow-glass-lg: 0 1px 0 0 rgba(255, 255, 255, 0.08) inset, 0 20px 48px -8px rgba(0, 0, 0, 0.6);
+  --shadow-glow-primary: 0 0 0 1px rgba(34, 211, 238, 0.4), 0 0 24px -4px rgba(34, 211, 238, 0.45);
+  --shadow-focus-ring: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-primary);
+
+  /* Durations */
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 500ms;
+  --duration-cinematic: 1200ms;
+
+  /* Easings */
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@theme inline {
+  /* Font references — must be in @theme inline (not @theme) so CSS var() chain resolves correctly */
+  --font-display: var(--font-satoshi);
+  --font-body: var(--font-inter);
+  --font-mono: var(--font-mono);
+}
+
+/* Reduced-motion last-resort safety net (Phase 3 ships per-component control) */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Body baseline */
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: var(--text-body);
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
