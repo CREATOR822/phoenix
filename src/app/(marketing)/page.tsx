@@ -1,6 +1,11 @@
 import { Logo } from '@/components/brand/Logo';
+import { sanityFetch } from '@/sanity/lib/live';
+import { homepageProbeQuery } from '@/sanity/queries';
 
-export default function HomePage() {
+export const revalidate = 60;
+
+export default async function HomePage() {
+  const { data } = await sanityFetch({ query: homepageProbeQuery });
   return (
     <main
       style={{
@@ -80,6 +85,7 @@ export default function HomePage() {
         <div style={{ marginTop: '96px' }}>
           <Logo variant="horizontal" height={32} />
         </div>
+        {data && <></>}
       </div>
     </main>
   );
