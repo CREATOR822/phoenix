@@ -49,6 +49,12 @@ Plans:
   2. Developer can switch the site between `production` and `staging` Sanity datasets via env var, with both populated and isolated from each other
   3. Editor toggles draft mode on the live site and sees unpublished content rendered in-place with a visible "Preview" indicator
   4. Editor clicks Publish in Studio and within 60 seconds the production page reflects the change without a redeploy (ISR revalidation webhook fires)
+**Plans**: 4 plans
+Plans:
+- [ ] 02-01-PLAN.md — Sanity project creation (human action) + Wave 0 test infrastructure (mocks + test files)
+- [ ] 02-02-PLAN.md — Package install, X-Frame-Options fix, Sanity configs, client layer, four schemas, typegen, Studio page
+- [ ] 02-03-PLAN.md — Draft mode API routes, revalidation webhook route, root layout wiring, homepage probe fetch
+- [ ] 02-04-PLAN.md — Staging dataset seeding (human action), webhook configuration, end-to-end CMS-03 + CMS-04 verification
 
 ### Phase 3: Animation Infrastructure (The Gate)
 **Goal**: A verified Lenis↔GSAP↔ScrollTrigger bridge, a global reduced-motion contract, and reusable animation primitives that every later phase depends on
@@ -154,7 +160,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation & Brand System | 1/1 | Complete | 2026-05-16 |
-| 2. Sanity CMS Layer | 0/TBD | Not started | - |
+| 2. Sanity CMS Layer | 0/4 | Not started | - |
 | 3. Animation Infrastructure (The Gate) | 0/TBD | Not started | - |
 | 4. Layout Shell | 0/TBD | Not started | - |
 | 5. Homepage & Core Sections | 0/TBD | Not started | - |
@@ -166,4 +172,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 
 ---
 
-*Last updated: 2026-05-16 — Phase 1 complete (1 plan, 2 tasks, 12 tests passing, pnpm build exit 0)*
+*Last updated: 2026-05-16 — Phase 2 planned (4 plans across 4 waves)*
