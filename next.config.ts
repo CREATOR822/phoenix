@@ -8,7 +8,7 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   async headers() {
-    return [{ source: '/(.*)', headers: securityHeaders }];
+    return [{ source: '/((?!studio).*)', headers: securityHeaders }];
   },
 };
 
