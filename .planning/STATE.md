@@ -9,29 +9,30 @@ See: .planning/PROJECT.md (updated 2026-05-16)
 
 ## Current Position
 
-Phase: 2 of 10 (Sanity CMS Layer) — PLANNED, ready to execute
-Plan: 0 of 4 in phase 2 — pending execution
-Status: Phase 2 planned — 4 plans in 4 waves, verification passed
-Last activity: 2026-05-16 — Phase 2 plans created (4 plans, verification passed)
+Phase: 2 of 10 (Sanity CMS Layer) — IN PROGRESS
+Plan: 2 of 4 in phase 2 — 02-02 complete
+Status: Phase 2 executing — 02-01 and 02-02 complete, 02-03 and 02-04 pending
+Last activity: 2026-05-16 — 02-02 executed: Sanity backbone (configs, 4 schemas, typegen, Studio page)
 
-Progress: [#░░░░░░░░░] 10%
+Progress: [##░░░░░░░░] 20%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
-- Average duration: 11 min
-- Total execution time: 0.18 hours
+- Total plans completed: 3
+- Average duration: 14 min
+- Total execution time: 0.73 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 01-foundation-brand-system | 1 | 11 min | 11 min |
+| 02-sanity-cms-layer | 2 | 32 min (est.) | 16 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (11 min)
-- Trend: baseline established
+- Last 5 plans: 01-01 (11 min), 02-01 (14 min), 02-02 (18 min)
+- Trend: stable
 
 *Updated after each plan completion.*
 
@@ -42,6 +43,10 @@ Progress: [#░░░░░░░░░] 10%
 Decisions are logged in PROJECT.md Key Decisions table.
 Recent decisions affecting current work:
 
+- sanity.config.ts 'use client' required as first line (SSR guard for Sanity Studio SPA)
+- @sanity/client must be a direct dependency for TypeScript module augmentation in generated types.ts to resolve correctly
+- Next.js 16 changed revalidateTag signature to 2 args (added profile param) — Wave 0 test stubs use 1-arg form; tests/types.d.ts provides compat overrides
+- schema.json (typegen intermediate) gitignored; types.ts committed as source of truth
 - Next.js 16.2.6 installed (not 15.x) — create-next-app@latest installs 16 as of 2026-05-16; plan documents this is acceptable
 - Next.js 15 (not 14) — React 19 + Turbopack stable, competitor parity
 - Lenis (not GSAP ScrollSmoother) — smaller bundle, decoupled, community standard
@@ -82,5 +87,5 @@ Items acknowledged and carried forward:
 ## Session Continuity
 
 Last session: 2026-05-16
-Stopped at: Phase 2 planned — 4 plans written, plan-checker passed (12 dimensions green)
-Resume: /gsd-execute-phase 2
+Stopped at: 02-02 complete — Sanity backbone (configs, 4 schemas, typegen, Studio page) — commit 4647581
+Resume: /gsd-execute-phase 2 (continue with 02-03)

@@ -17,8 +17,8 @@
 
 ### CMS — Sanity Content Management
 
-- [ ] **CMS-01**: Content editor can manage all case studies, services, and team bios through Sanity v3 Studio with fully typed schemas (no untyped `any` fields)
-- [ ] **CMS-02**: Developer can test content changes in a staging Sanity dataset without affecting the live production site
+- [x] **CMS-01**: Content editor can manage all case studies, services, and team bios through Sanity v3 Studio with fully typed schemas (no untyped `any` fields) *(completed 2026-05-16 — 4 schemas + typegen with 0 any types)*
+- [x] **CMS-02**: Developer can test content changes in a staging Sanity dataset without affecting the live production site *(completed 2026-05-16 — NEXT_PUBLIC_SANITY_DATASET env var controls active dataset)*
 - [ ] **CMS-03**: Content editor can preview unpublished draft content in-situ on the Next.js site via Visual Editing mode before publishing
 - [ ] **CMS-04**: Content editor can publish a Sanity document and see the change reflected on the live site within 60 seconds via on-demand ISR revalidation webhook (no manual redeploy)
 
