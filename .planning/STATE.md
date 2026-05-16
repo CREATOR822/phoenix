@@ -10,28 +10,28 @@ See: .planning/PROJECT.md (updated 2026-05-16)
 ## Current Position
 
 Phase: 2 of 10 (Sanity CMS Layer) — IN PROGRESS
-Plan: 2 of 4 in phase 2 — 02-02 complete
-Status: Phase 2 executing — 02-01 and 02-02 complete, 02-03 and 02-04 pending
-Last activity: 2026-05-16 — 02-02 executed: Sanity backbone (configs, 4 schemas, typegen, Studio page)
+Plan: 3 of 4 in phase 2 — 02-03 complete
+Status: Phase 2 executing — 02-01, 02-02, and 02-03 complete, 02-04 pending
+Last activity: 2026-05-16 — 02-03 executed: draft mode routes, revalidation webhook, layout wiring, homepage probe fetch
 
-Progress: [##░░░░░░░░] 20%
+Progress: [###░░░░░░░] 25%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 3
+- Total plans completed: 4
 - Average duration: 14 min
-- Total execution time: 0.73 hours
+- Total execution time: 0.98 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 01-foundation-brand-system | 1 | 11 min | 11 min |
-| 02-sanity-cms-layer | 2 | 32 min (est.) | 16 min |
+| 02-sanity-cms-layer | 3 | 47 min (est.) | 16 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (11 min), 02-01 (14 min), 02-02 (18 min)
+- Last 5 plans: 01-01 (11 min), 02-01 (14 min), 02-02 (18 min), 02-03 (15 min)
 - Trend: stable
 
 *Updated after each plan completion.*
@@ -43,6 +43,7 @@ Progress: [##░░░░░░░░] 20%
 Decisions are logged in PROJECT.md Key Decisions table.
 Recent decisions affecting current work:
 
+- Vitest alias must be array form (not object) when mixing base + subpath aliases — object form silently uses base alias as prefix match for subpaths
 - sanity.config.ts 'use client' required as first line (SSR guard for Sanity Studio SPA)
 - @sanity/client must be a direct dependency for TypeScript module augmentation in generated types.ts to resolve correctly
 - Next.js 16 changed revalidateTag signature to 2 args (added profile param) — Wave 0 test stubs use 1-arg form; tests/types.d.ts provides compat overrides
@@ -87,5 +88,5 @@ Items acknowledged and carried forward:
 ## Session Continuity
 
 Last session: 2026-05-16
-Stopped at: 02-02 complete — Sanity backbone (configs, 4 schemas, typegen, Studio page) — commit 4647581
-Resume: /gsd-execute-phase 2 (continue with 02-03)
+Stopped at: 02-03 complete — draft mode routes, revalidation webhook, layout wiring, homepage probe fetch — commit 0747072
+Resume: /gsd-execute-phase 2 (continue with 02-04)
